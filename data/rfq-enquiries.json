@@ -1,0 +1,32 @@
+[
+  {
+    "referenceCode": "NX-2026-7468",
+    "product": "Sangli Golden Raisins",
+    "quantity": "1–5 MT",
+    "destinationCountry": "United Arab Emirates (Jebel Ali)",
+    "buyerType": "Importer / Wholesaler",
+    "incoterm": "CIF",
+    "companyName": "Al Noor Foodstuff Trading LLC",
+    "businessEmail": "procurement@alnoor-example.ae",
+    "phone": "+971 50 000 0000",
+    "additionalRequirements": "10 kg export cartons with food-grade inner liner. Please include moisture and SO2 batch specification.",
+    "status": "received",
+    "createdAt": "2026-12-02T19:36:54.599Z",
+    "updatedAt": "2026-12-02T19:36:54.599Z"
+  },
+  {
+    "referenceCode": "NX-2026-1001",
+    "product": "Sangli Golden Raisins",
+    "quantity": "1–5 MT",
+    "destinationCountry": "United Arab Emirates (Jebel Ali)",
+    "buyerType": "Importer / Wholesaler",
+    "incoterm": "CIF",
+    "companyName": "Al Noor Foodstuff Trading LLC (Sample Record)",
+    "businessEmail": "procurement@example-importer.ae",
+    "phone": "+971 50 000 0000",
+    "additionalRequirements": "Sample demonstration record: 10 kg export cartons, moisture check report.",
+    "status": "quotation_prepared",
+    "createdAt": "2026-11-28T09:15:00.000Z",
+    "updatedAt": "2026-11-29T14:30:00.000Z"
+  }
+]
